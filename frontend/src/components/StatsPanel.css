@@ -1,0 +1,213 @@
+.stats-panel {
+  background-color: #2d2d2d;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow-y: auto;
+}
+
+.stats-panel h2 {
+  font-size: 18px;
+  color: #00ff88;
+  margin-bottom: 0;
+}
+
+.stats-panel h3 {
+  font-size: 14px;
+  color: #cccccc;
+  margin-bottom: 8px;
+}
+
+.no-data {
+  color: #888888;
+  font-size: 14px;
+  text-align: center;
+  padding: 20px;
+}
+
+.game-status {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px;
+  background-color: #404040;
+  border-radius: 4px;
+}
+
+.status-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+.status-item .label {
+  color: #aaaaaa;
+}
+
+.status-item .value {
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.status-item.winner .value {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.status-item .value.team-1 {
+  color: #409CFF;
+}
+
+.status-item .value.team-2 {
+  color: #FF4040;
+}
+.status-item .value.tie {
+  color: #cccccc;
+}
+
+.team-comparison {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.comparison-row {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  background-color: #404040;
+  border-radius: 4px;
+}
+
+.team-stat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.team-stat.team-1 {
+  justify-content: flex-start;
+}
+
+.team-stat.team-2 {
+  justify-content: flex-end;
+}
+
+.team-label {
+  font-size: 10px;
+  color: #aaaaaa;
+}
+
+.team-value {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.team-stat.team-1 .team-value {
+  color: #409CFF;
+}
+
+.team-stat.team-2 .team-value {
+  color: #FF4040;
+}
+
+.stat-name {
+  font-size: 12px;
+  color: #cccccc;
+  text-align: center;
+  min-width: 60px;
+}
+
+.mode-specific {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.points-display {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.points-team {
+  background-color: #404040;
+  padding: 16px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.points-team .label {
+  font-size: 12px;
+  color: #aaaaaa;
+}
+
+.points-team .value {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.points-team.team-1 .value {
+  color: #409CFF;
+}
+
+.points-team.team-2 .value {
+  color: #FF4040;
+}
+
+.capture-note {
+  font-size: 12px;
+  color: #cccccc;
+  padding: 8px;
+  background-color: #363636;
+  border-radius: 4px;
+}
+
+.capture-note .team-1 {
+  color: #409CFF;
+}
+
+.capture-note .team-2 {
+  color: #FF4040;
+}
+
+.analytics-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.analytics-item {
+  background-color: #404040;
+  padding: 12px;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.analytics-item .label {
+  font-size: 10px;
+  color: #aaaaaa;
+  text-align: center;
+}
+
+.analytics-item .value {
+  font-size: 14px;
+  font-weight: 600;
+  color: #00ff88;
+}

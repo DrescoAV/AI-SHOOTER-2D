@@ -1,0 +1,155 @@
+.message-log {
+  background: rgba(15, 15, 20, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 8px;
+  padding: 12px;
+  margin-top: 16px;
+  max-height: 300px;
+  display: flex;
+  flex-direction: column;
+}
+
+.message-log__header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.message-log__header h3 {
+  margin: 0;
+  font-size: 1rem;
+  color: #fff;
+}
+
+.message-log__filters {
+  display: flex;
+  gap: 6px;
+}
+
+.filter-btn {
+  flex: 1;
+  background: rgba(255, 255, 255, 0.08);
+  border: none;
+  border-radius: 4px;
+  padding: 4px 6px;
+  color: #ddd;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.filter-btn.active {
+  background: #00a8ff;
+  color: #000;
+}
+
+.message-log__list {
+  margin-top: 8px;
+  flex: 1;
+  overflow-y: auto;
+  font-size: 0.82rem;
+}
+
+.message-log__counts {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.75rem;
+  color: #cfe0ff;
+  margin-bottom: 6px;
+}
+
+.message-log__loading,
+.message-log__empty {
+  color: #aaa;
+  font-style: italic;
+}
+
+.message-log__list ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.message-log__list li {
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 6px;
+  padding: 6px 8px;
+  border-left: 3px solid transparent;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.message-log__list li:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.message-log__list li.selected {
+  background: rgba(0, 168, 255, 0.15);
+}
+
+.message-log__list li.team-1 {
+  border-left-color: #409CFF;
+}
+
+.message-log__list li.team-2 {
+  border-left-color: #FF4040;
+}
+
+.msg-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.7rem;
+  color: #aaa;
+}
+
+.msg-body {
+  color: #eee;
+  font-weight: 500;
+}
+
+.msg-body .msg-type {
+  text-transform: uppercase;
+  margin-right: 6px;
+}
+
+.msg-recipients {
+  font-size: 0.7rem;
+  color: #8fa1b3;
+}
+
+.msg-topology {
+  font-size: 0.7rem;
+  color: #cfe0ff;
+}
+.message-log__detail {
+  margin-top: 8px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 6px;
+  padding: 8px;
+  font-size: 0.75rem;
+}
+
+.message-log__detail .detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.message-log__detail .detail-header button {
+  background: transparent;
+  border: none;
+  color: #ccc;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.message-log__detail pre {
+  background: rgba(0, 0, 0, 0.3);
+  padding: 6px;
+  border-radius: 4px;
+  overflow-x: auto;
+  margin: 4px 0 0;
+}

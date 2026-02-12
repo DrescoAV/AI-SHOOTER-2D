@@ -1,0 +1,226 @@
+.controls-panel {
+  background-color: #2d2d2d;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.controls-panel h2 {
+  font-size: 18px;
+  color: #00ff88;
+  margin-bottom: 8px;
+}
+
+.controls-panel h3 {
+  font-size: 14px;
+  color: #cccccc;
+  margin-bottom: 8px;
+}
+
+.controls-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.controls-buttons button {
+  padding: 12px;
+  font-weight: 600;
+}
+
+.btn-start {
+  background-color: #00ff88;
+  color: #1a1a1a;
+}
+
+.btn-stop {
+  background-color: #ff4040;
+  color: #ffffff;
+}
+
+.btn-step {
+  background-color: #409CFF;
+  color: #ffffff;
+}
+
+.btn-reset {
+  background-color: #888888;
+  color: #ffffff;
+}
+
+.btn-rematch {
+  background-color: #ffaa00;
+  color: #1a1a1a;
+}
+
+.config-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.config-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.config-item label {
+  font-size: 12px;
+  color: #aaaaaa;
+  font-weight: 500;
+}
+
+.config-item select,
+.config-item input {
+  padding: 8px;
+  background-color: #404040;
+  border: 1px solid #555555;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.legend {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #cccccc;
+}
+
+.color-box {
+  width: 16px;
+  height: 16px;
+  border-radius: 2px;
+  border: 1px solid #555555;
+}
+
+.color-box.team1 {
+  background-color: #409CFF;
+}
+
+.color-box.team2 {
+  background-color: #FF4040;
+}
+
+.btn-spawn-editor,
+.btn-add-agent,
+.btn-place-agent,
+.btn-remove-agent,
+.btn-clear-spawns {
+  padding: 8px 10px;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+}
+
+.btn-spawn-editor {
+  background-color: #555555;
+  color: #ffffff;
+}
+
+.btn-add-agent {
+  background-color: #00b36b;
+  color: #ffffff;
+}
+
+.btn-place-agent {
+  background-color: #409CFF;
+  color: #ffffff;
+}
+
+.btn-remove-agent {
+  background-color: #ff4040;
+  color: #ffffff;
+}
+
+.btn-clear-spawns {
+  background-color: #888888;
+  color: #ffffff;
+}
+
+.spawn-editor {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  background-color: #333333;
+  border-radius: 6px;
+}
+
+.spawn-editor__note {
+  font-size: 12px;
+  color: #bbbbbb;
+}
+
+.spawn-editor__error {
+  font-size: 12px;
+  color: #ff9f9f;
+}
+
+.spawn-editor__add {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  align-items: center;
+}
+
+.spawn-editor__add label {
+  font-size: 12px;
+  color: #aaaaaa;
+}
+
+.spawn-editor__add select {
+  padding: 6px;
+  background-color: #404040;
+  border: 1px solid #555555;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 13px;
+}
+
+.spawn-editor__teams {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.spawn-editor__team-title {
+  font-size: 12px;
+  color: #cccccc;
+  margin-bottom: 4px;
+}
+
+.spawn-editor__row {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr auto;
+  gap: 8px;
+  align-items: center;
+  padding: 6px 8px;
+  border-radius: 4px;
+  background-color: #2a2a2a;
+}
+
+.spawn-editor__row.selected {
+  outline: 2px solid #00ff88;
+}
+
+.spawn-editor__role,
+.spawn-editor__pos {
+  font-size: 12px;
+  color: #dddddd;
+}
+
+.spawn-editor__row-actions {
+  display: flex;
+  gap: 6px;
+}

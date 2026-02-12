@@ -1,0 +1,164 @@
+.replay-panel {
+  background-color: #2d2d2d;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.replay-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.replay-panel h2 {
+  font-size: 18px;
+  color: #00ff88;
+  margin: 0;
+}
+
+.replay-status {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  background-color: #404040;
+  color: #cccccc;
+}
+
+.replay-status.active {
+  background-color: #1f512f;
+  color: #7dffb3;
+}
+
+.replay-status.ready {
+  background-color: #3c3c3c;
+  color: #ffd27d;
+}
+
+.replay-status.idle {
+  background-color: #512121;
+  color: #ff9b9b;
+}
+
+.replay-history {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.replay-history label {
+  font-size: 12px;
+  color: #aaaaaa;
+  font-weight: 500;
+}
+
+.replay-history-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.replay-history-controls select {
+  flex: 1;
+  padding: 8px;
+  background-color: #404040;
+  border: 1px solid #555555;
+  border-radius: 4px;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.replay-history-controls button {
+  padding: 8px 10px;
+  font-weight: 600;
+}
+
+.btn-replay-refresh {
+  background-color: #666666;
+  color: #ffffff;
+}
+
+.replay-controls {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.replay-controls button {
+  padding: 10px;
+  font-weight: 600;
+}
+
+.replay-speed {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.replay-speed label {
+  font-size: 12px;
+  color: #aaaaaa;
+  font-weight: 500;
+}
+
+.btn-replay-load {
+  background-color: #888888;
+  color: #ffffff;
+}
+
+.btn-replay-play {
+  background-color: #00ff88;
+  color: #1a1a1a;
+}
+
+.btn-replay-step {
+  background-color: #409cff;
+  color: #ffffff;
+}
+
+.btn-replay-exit {
+  background-color: #ff4040;
+  color: #ffffff;
+  grid-column: span 2;
+}
+
+.replay-slider {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.replay-slider input[type="range"] {
+  width: 100%;
+}
+
+.replay-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11px;
+  color: #aaaaaa;
+}
+
+.replay-note,
+.replay-error {
+  font-size: 12px;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #404040;
+}
+
+.replay-note {
+  background-color: #262626;
+  color: #b0b0b0;
+}
+
+.replay-error {
+  background-color: #3a2020;
+  border-color: #5a2a2a;
+  color: #ffb3b3;
+}
